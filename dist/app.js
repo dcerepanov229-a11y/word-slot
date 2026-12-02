@@ -1,5 +1,5 @@
-import {rarities,draw,parseSave} from './game.mjs?v=20261202-intro1';
-import {API_URL} from './config.js?v=20261202-network4';
+import {rarities,draw,parseSave} from './game.mjs?v=20261202-progress5';
+import {API_URL} from './config.js?v=20261202-progress5';
 import {playSplash,dismissSplash} from './splash.js?v=20261202-intro2';
 const $=id=>document.getElementById(id);
 const tg=window.Telegram?.WebApp;
@@ -8,7 +8,7 @@ let words=[],state,spinning=false,limit=60,audioEnabled=false,audioContext;
 const player=tg?.initDataUnsafe?.user;
 let online=!!(API_URL&&tg?.initData);
 const storageKey=player?.id?`slovo-slot-v1-${player.id}`:'slovo-slot-v1';
-function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{$('storage-warning').hidden=false}}
+function save(){try{localStorage.setItem(online?storageKey+'-server':storageKey,JSON.stringify(state))}catch{$('storage-warning').hidden=false}}
 function tone(frequency,duration=.08,volume=.04,delay=0){if(!audioEnabled)return;try{audioContext??=new AudioContext();audioContext.resume();const osc=audioContext.createOscillator(),gain=audioContext.createGain(),t=audioContext.currentTime+delay;osc.type='sine';osc.connect(gain);gain.connect(audioContext.destination);osc.frequency.setValueAtTime(frequency,t);gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(volume,t+.008);gain.gain.exponentialRampToValueAtTime(.001,t+duration);osc.start(t);osc.stop(t+duration+.01)}catch{}}
 function beep(rarity){const root={common:440,rare:554,epic:659,legendary:880,interesting:740,insane:988}[rarity];[1,1.25,1.5].forEach((ratio,i)=>tone(root*ratio,.24,.035,i*.08))}
 async function api(path,body={}){
@@ -58,7 +58,7 @@ async function spin(){
  spinning=true;$('spin').disabled=true;$('spin').textContent='Ловим слово…';document.body.classList.add('spinning');
  tone(220,.15,.035);tone(330,.16,.03,.08);
  try{
-  const pending=online?serverSpin():Promise.resolve(draw(words));
+  const pending=online?serverSpin():Promise.resolve(draw(words,Math.random,state.inventory));
   // Capture rejection immediately while the visual reel is running.
   const outcome=pending.then(value=>({value}),error=>({error}));
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -69,7 +69,7 @@ async function spin(){
   }
   const result=await outcome;if(result.error)throw result.error;
   const {word:w,rarity}=result.value,fresh=w&&!state.inventory[w.id];
-  if(online){state=parseSave(JSON.stringify(result.value.state),words)}else{if(w)state.inventory[w.id]=(state.inventory[w.id]||0)+1;state.spins++;state.last=w?.id||null;save()}
+  if(online){state=parseSave(JSON.stringify(result.value.state),words);save()}else{if(w)state.inventory[w.id]=(state.inventory[w.id]||0)+1;state.spins++;state.last=w?.id||null;save()}
   if(w)showWord(w,fresh);else{$('word').textContent=rarities[rarity].name;$('word').style.color=rarities[rarity].color;$('result').style.color=rarities[rarity].color;$('result').textContent='Слова скоро появятся · вращение учтено'}
   render();beep(rarity);try{tg?.HapticFeedback?.notificationOccurred('success')}catch{}
  }catch(error){$('word').textContent='Попробуем ещё?';$('result').textContent=error.message}
@@ -81,8 +81,10 @@ async function init(){let splashDone=Promise.resolve();try{
  const response=await fetch('./words.json',{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('words');words=await response.json();
  if(!words.length||new Set(words.map(w=>w.id)).size!==words.length||words.some(w=>!rarities[w.rarity]||typeof w.text!=='string'))throw Error('dictionary');
  splashDone=playSplash(words);
- let raw=null;try{raw=localStorage.getItem(storageKey)}catch{$('storage-warning').hidden=false}
- state=parseSave(raw,words);if(online){try{state=parseSave(JSON.stringify((await api('/me')).state),words)}catch{online=false;$('result').textContent='Локальный режим · сервер недоступен. Эти находки сохраняются на устройстве и не входят в общий рейтинг.'}}if(state.last)showWord(words.find(w=>w.id===state.last),false);render();$('spin').disabled=false;
+ let raw=null;try{raw=localStorage.getItem(online?storageKey+'-server':storageKey)}catch{$('storage-warning').hidden=false}
+ state=parseSave(raw,words);render();
+ if(online){try{state=parseSave(JSON.stringify((await api('/me')).state),words);save()}catch{$('result').textContent='Нет связи с сервером. Показана последняя сохранённая коллекция. Повтори вращение или зайди позже.'}}
+ if(state.last)showWord(words.find(w=>w.id===state.last),false);render();$('spin').disabled=false;
  $('odds-list').innerHTML=Object.entries(rarities).map(([key,r])=>`<div class="odds-row" style="--color:${r.color}"><div><b>${r.plural}</b></div><strong>${r.chance}%</strong></div>`).join('');
  }catch(error){$('result').textContent=words.length?'Не удалось подключиться к серверу. Открой игру заново из Telegram или попробуй позже.':'Не удалось загрузить слова. Обнови страницу.'}
  finally{await splashDone;await dismissSplash();$('splash').hidden=true;document.querySelector('main').inert=false;document.body.classList.remove('entering','splash-exiting')}}
@@ -93,7 +95,7 @@ document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click
 $('sound').addEventListener('click',()=>{audioEnabled=!audioEnabled;$('sound').setAttribute('aria-pressed',String(audioEnabled));$('sound').setAttribute('aria-label',audioEnabled?'Выключить звук':'Включить звук');$('sound').classList.toggle('enabled',audioEnabled);beep('common')});
 function avatar(user){const el=document.createElement('span');el.className='avatar';el.textContent=(user?.first_name||user?.name||'?').slice(0,1).toUpperCase();const url=user?.photo_url;if(url){try{if(new URL(url).protocol==='https:'){const img=document.createElement('img');img.src=url;img.alt='';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove());el.append(img)}}catch{}}return el}
 function renderProfile(){const el=$('profile');el.append(avatar(player));const text=document.createElement('span');text.textContent=player?(player.username?'@'+player.username:[player.first_name,player.last_name].filter(Boolean).join(' ')):'Гость · открой в Telegram для своего профиля';el.append(text)}
-async function loadLeaders(){const el=$('leader-list');el.replaceChildren();if(!API_URL||!tg?.initData){el.textContent='Открой игру из Telegram, чтобы увидеть общий рейтинг.';return}el.textContent='Загружаем лидеров…';try{const {leaders}=await api('/leaders');el.replaceChildren();if(!leaders.length){el.textContent='Первое место пока свободно. Невменяемых слов ещё ни у кого нет.';return}leaders.forEach((user,i)=>{const row=document.createElement('div');row.className='leader-row';const rank=document.createElement('b');rank.textContent=i+1;row.append(rank,avatar(user));const name=document.createElement('span');name.textContent=user.username?'@'+user.username:user.name;row.append(name);const score=document.createElement('strong');score.textContent=user.score+' слов';row.append(score);el.append(row)})}catch(error){el.textContent='Нет связи с рейтингом. Проверь соединение и нажми «Обновить». Локальные находки в топ не входят.'}}
+async function loadLeaders(){const el=$('leader-list');el.replaceChildren();if(!API_URL||!tg?.initData){el.textContent='Открой игру из Telegram, чтобы увидеть общий рейтинг.';return}el.textContent='Загружаем лидеров…';try{const {leaders}=await api('/leaders');el.replaceChildren();if(!leaders.length){el.textContent='Первое место пока свободно. Невменяемых слов ещё ни у кого нет.';return}leaders.forEach((user,i)=>{const row=document.createElement('div');row.className='leader-row';row.append(avatar(user));const name=document.createElement('span');name.textContent=user.username?'@'+user.username:user.name;row.append(name);const score=document.createElement('strong');score.textContent=user.word;row.append(score);el.append(row)})}catch(error){el.textContent='Нет связи с рейтингом. Проверь соединение и нажми «Обновить». Локальные находки в топ не входят.'}}
 $('refresh-leaders').addEventListener('click',loadLeaders);
 const palettes={green:['Зелёный','#d5fa43'],pink:['Розовый','#ff98d2'],blue:['Голубой','#85d8ff'],red:['Красный','#ff8888'],yellow:['Жёлтый','#ffe074'],brown:['Коричневый','#cfa17c'],purple:['Фиолетовый','#c4a0ff']};
 let prefs={palette:'green',background:'none'};try{prefs={...prefs,...JSON.parse(localStorage.getItem('slovo-appearance')||'{}')}}catch{}
