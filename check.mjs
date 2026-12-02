@@ -9,8 +9,10 @@ for(const text of 'жинка друн ч меллстрой боров литв
 for(const text of 'драздроперма хуй Мишенька долбакюй маразмот хуесосность очкодав'.split(' '))assert.equal(words.find(w=>w.text===text)?.rarity,'insane');
 assert.equal(Object.values(rarities).reduce((n,r)=>n+r.chance,0),100);
 const showcase=showcaseWords(words);assert.equal(showcase.length,167);assert.ok(showcase.every(w=>rarities[w.rarity].chance<=5));assert.deepEqual(new Set(showcase.map(w=>w.rarity)),new Set(['legendary','interesting','insane']));assert.deepEqual(showcaseWords([{rarity:'unknown'}]),[]);
-for(const [roll,expected] of [[0,'common'],[.64999,'common'],[.65,'rare'],[.86999,'rare'],[.87,'epic'],[.93999,'epic'],[.94,'legendary'],[.98999,'legendary'],[.99,'interesting'],[.99499,'interesting'],[.995,'insane'],[.99999,'insane']]){let n=0;const result=draw(words,()=>n++?0:roll);assert.equal(result.rarity,expected);assert.equal(result.word.rarity,expected)}
+for(const [roll,expected] of [[0,'common'],[.65399,'common'],[.65401,'rare'],[.87399,'rare'],[.87401,'epic'],[.94399,'epic'],[.94401,'legendary'],[.99399,'legendary'],[.99401,'interesting'],[.99899,'interesting'],[.99901,'insane']]){let n=0;const result=draw(words,()=>n++?0:roll);assert.equal(result.rarity,expected);assert.equal(result.word.rarity,expected)}
+for(const rarity of ['common','rare','epic']){const pool=words.filter(w=>w.rarity===rarity),first=draw(pool,()=>0);assert.equal(draw(pool,()=>0,{[first.word.id]:1}).word.id,first.word.id)}
+for(const rarity of ['legendary','interesting','insane']){const pool=words.filter(w=>w.rarity===rarity),first=draw(pool,()=>0);assert.notEqual(draw(pool,()=>0,{[first.word.id]:1}).word.id,first.word.id)}
 assert.deepEqual(parseSave('{bad',words),{spins:0,inventory:{},last:null});
 assert.deepEqual(parseSave(JSON.stringify({spins:99,inventory:{w0001:2,w0002:-3,unknown:1},last:'w0001'}),words),{spins:99,inventory:{w0001:2},last:'w0001'});
-const emptyPool=words.filter(w=>w.rarity!=='insane');assert.deepEqual(draw(emptyPool,()=>.999),{rarity:'insane',word:null});
+const emptyPool=words.filter(w=>w.rarity!=='insane');assert.notEqual(draw(emptyPool,()=>.999).rarity,'insane');
 console.log('PASS: dictionary, uniqueness, rarity counts, probability boundaries, save validation');
