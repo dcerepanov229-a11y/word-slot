@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/me",
+      "destination": "https://slovo-api.dcerepanov229-d5f.workers.dev/me"
+    },
+    {
+      "source": "/spin",
+      "destination": "https://slovo-api.dcerepanov229-d5f.workers.dev/spin"
+    },
+    {
+      "source": "/leaders",
+      "destination": "https://slovo-api.dcerepanov229-d5f.workers.dev/leaders"
+    }
+  ]
+}
