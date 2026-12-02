@@ -1,0 +1,7 @@
+{
+  "name": "slovo-ranking",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "vars": { "APP_ORIGIN": "https://YOUR-LOGIN.github.io" },
+  "d1_databases": [{ "binding": "DB", "database_name": "slovo", "database_id": "REPLACE_WITH_D1_DATABASE_ID" }]
+}

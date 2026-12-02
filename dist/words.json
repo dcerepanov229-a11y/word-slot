@@ -1,0 +1,5587 @@
+[
+  {
+    "id": "w0001",
+    "text": "дом",
+    "rarity": "common"
+  },
+  {
+    "id": "w0002",
+    "text": "кот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0003",
+    "text": "собака",
+    "rarity": "common"
+  },
+  {
+    "id": "w0004",
+    "text": "стол",
+    "rarity": "common"
+  },
+  {
+    "id": "w0005",
+    "text": "стул",
+    "rarity": "common"
+  },
+  {
+    "id": "w0006",
+    "text": "окно",
+    "rarity": "common"
+  },
+  {
+    "id": "w0007",
+    "text": "дверь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0008",
+    "text": "пол",
+    "rarity": "common"
+  },
+  {
+    "id": "w0009",
+    "text": "потолок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0010",
+    "text": "стена",
+    "rarity": "common"
+  },
+  {
+    "id": "w0011",
+    "text": "крыша",
+    "rarity": "common"
+  },
+  {
+    "id": "w0012",
+    "text": "комната",
+    "rarity": "common"
+  },
+  {
+    "id": "w0013",
+    "text": "кухня",
+    "rarity": "common"
+  },
+  {
+    "id": "w0014",
+    "text": "спальня",
+    "rarity": "common"
+  },
+  {
+    "id": "w0015",
+    "text": "ванная",
+    "rarity": "common"
+  },
+  {
+    "id": "w0016",
+    "text": "коридор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0017",
+    "text": "балкон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0018",
+    "text": "лестница",
+    "rarity": "common"
+  },
+  {
+    "id": "w0019",
+    "text": "лифт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0020",
+    "text": "подъезд",
+    "rarity": "common"
+  },
+  {
+    "id": "w0021",
+    "text": "двор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0022",
+    "text": "улица",
+    "rarity": "common"
+  },
+  {
+    "id": "w0023",
+    "text": "дорога",
+    "rarity": "common"
+  },
+  {
+    "id": "w0024",
+    "text": "тропа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0025",
+    "text": "мост",
+    "rarity": "common"
+  },
+  {
+    "id": "w0026",
+    "text": "парк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0027",
+    "text": "сад",
+    "rarity": "common"
+  },
+  {
+    "id": "w0028",
+    "text": "лес",
+    "rarity": "common"
+  },
+  {
+    "id": "w0029",
+    "text": "поле",
+    "rarity": "common"
+  },
+  {
+    "id": "w0030",
+    "text": "луг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0031",
+    "text": "река",
+    "rarity": "common"
+  },
+  {
+    "id": "w0032",
+    "text": "озеро",
+    "rarity": "common"
+  },
+  {
+    "id": "w0033",
+    "text": "море",
+    "rarity": "common"
+  },
+  {
+    "id": "w0034",
+    "text": "океан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0035",
+    "text": "гора",
+    "rarity": "common"
+  },
+  {
+    "id": "w0036",
+    "text": "холм",
+    "rarity": "common"
+  },
+  {
+    "id": "w0037",
+    "text": "берег",
+    "rarity": "common"
+  },
+  {
+    "id": "w0038",
+    "text": "остров",
+    "rarity": "common"
+  },
+  {
+    "id": "w0039",
+    "text": "песок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0040",
+    "text": "камень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0041",
+    "text": "земля",
+    "rarity": "common"
+  },
+  {
+    "id": "w0042",
+    "text": "небо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0043",
+    "text": "солнце",
+    "rarity": "common"
+  },
+  {
+    "id": "w0044",
+    "text": "луна",
+    "rarity": "common"
+  },
+  {
+    "id": "w0045",
+    "text": "звезда",
+    "rarity": "common"
+  },
+  {
+    "id": "w0046",
+    "text": "облако",
+    "rarity": "common"
+  },
+  {
+    "id": "w0047",
+    "text": "дождь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0048",
+    "text": "снег",
+    "rarity": "common"
+  },
+  {
+    "id": "w0049",
+    "text": "ветер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0050",
+    "text": "туман",
+    "rarity": "common"
+  },
+  {
+    "id": "w0051",
+    "text": "роса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0052",
+    "text": "лёд",
+    "rarity": "common"
+  },
+  {
+    "id": "w0053",
+    "text": "мороз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0054",
+    "text": "жара",
+    "rarity": "common"
+  },
+  {
+    "id": "w0055",
+    "text": "холод",
+    "rarity": "common"
+  },
+  {
+    "id": "w0056",
+    "text": "тепло",
+    "rarity": "common"
+  },
+  {
+    "id": "w0057",
+    "text": "утро",
+    "rarity": "common"
+  },
+  {
+    "id": "w0058",
+    "text": "день",
+    "rarity": "common"
+  },
+  {
+    "id": "w0059",
+    "text": "вечер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0060",
+    "text": "ночь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0061",
+    "text": "рассвет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0062",
+    "text": "закат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0063",
+    "text": "полдень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0064",
+    "text": "полночь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0065",
+    "text": "весна",
+    "rarity": "common"
+  },
+  {
+    "id": "w0066",
+    "text": "лето",
+    "rarity": "common"
+  },
+  {
+    "id": "w0067",
+    "text": "осень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0068",
+    "text": "зима",
+    "rarity": "common"
+  },
+  {
+    "id": "w0069",
+    "text": "год",
+    "rarity": "common"
+  },
+  {
+    "id": "w0070",
+    "text": "месяц",
+    "rarity": "common"
+  },
+  {
+    "id": "w0071",
+    "text": "неделя",
+    "rarity": "common"
+  },
+  {
+    "id": "w0072",
+    "text": "час",
+    "rarity": "common"
+  },
+  {
+    "id": "w0073",
+    "text": "минута",
+    "rarity": "common"
+  },
+  {
+    "id": "w0074",
+    "text": "секунда",
+    "rarity": "common"
+  },
+  {
+    "id": "w0075",
+    "text": "время",
+    "rarity": "common"
+  },
+  {
+    "id": "w0076",
+    "text": "миг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0077",
+    "text": "человек",
+    "rarity": "common"
+  },
+  {
+    "id": "w0078",
+    "text": "друг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0079",
+    "text": "семья",
+    "rarity": "common"
+  },
+  {
+    "id": "w0080",
+    "text": "мама",
+    "rarity": "common"
+  },
+  {
+    "id": "w0081",
+    "text": "папа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0082",
+    "text": "брат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0083",
+    "text": "сестра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0084",
+    "text": "бабушка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0085",
+    "text": "дедушка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0086",
+    "text": "ребёнок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0087",
+    "text": "мальчик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0088",
+    "text": "девочка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0089",
+    "text": "сосед",
+    "rarity": "common"
+  },
+  {
+    "id": "w0090",
+    "text": "гость",
+    "rarity": "common"
+  },
+  {
+    "id": "w0091",
+    "text": "учитель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0092",
+    "text": "ученик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0093",
+    "text": "врач",
+    "rarity": "common"
+  },
+  {
+    "id": "w0094",
+    "text": "повар",
+    "rarity": "common"
+  },
+  {
+    "id": "w0095",
+    "text": "водитель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0096",
+    "text": "продавец",
+    "rarity": "common"
+  },
+  {
+    "id": "w0097",
+    "text": "мастер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0098",
+    "text": "художник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0099",
+    "text": "поэт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0100",
+    "text": "писатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0101",
+    "text": "музыкант",
+    "rarity": "common"
+  },
+  {
+    "id": "w0102",
+    "text": "актёр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0103",
+    "text": "певец",
+    "rarity": "common"
+  },
+  {
+    "id": "w0104",
+    "text": "танцор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0105",
+    "text": "спортсмен",
+    "rarity": "common"
+  },
+  {
+    "id": "w0106",
+    "text": "садовник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0107",
+    "text": "строитель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0108",
+    "text": "рыбак",
+    "rarity": "common"
+  },
+  {
+    "id": "w0109",
+    "text": "охотник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0110",
+    "text": "лётчик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0111",
+    "text": "моряк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0112",
+    "text": "капитан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0113",
+    "text": "солдат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0114",
+    "text": "фермер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0115",
+    "text": "пекарь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0116",
+    "text": "портной",
+    "rarity": "common"
+  },
+  {
+    "id": "w0117",
+    "text": "парикмахер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0118",
+    "text": "библиотекарь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0119",
+    "text": "инженер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0120",
+    "text": "переводчик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0121",
+    "text": "журналист",
+    "rarity": "common"
+  },
+  {
+    "id": "w0122",
+    "text": "фотограф",
+    "rarity": "common"
+  },
+  {
+    "id": "w0123",
+    "text": "режиссёр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0124",
+    "text": "учёный",
+    "rarity": "common"
+  },
+  {
+    "id": "w0125",
+    "text": "студент",
+    "rarity": "common"
+  },
+  {
+    "id": "w0126",
+    "text": "директор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0127",
+    "text": "начальник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0128",
+    "text": "работник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0129",
+    "text": "помощник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0130",
+    "text": "курьер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0131",
+    "text": "кассир",
+    "rarity": "common"
+  },
+  {
+    "id": "w0132",
+    "text": "официант",
+    "rarity": "common"
+  },
+  {
+    "id": "w0133",
+    "text": "турист",
+    "rarity": "common"
+  },
+  {
+    "id": "w0134",
+    "text": "пассажир",
+    "rarity": "common"
+  },
+  {
+    "id": "w0135",
+    "text": "пешеход",
+    "rarity": "common"
+  },
+  {
+    "id": "w0136",
+    "text": "покупатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0137",
+    "text": "зритель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0138",
+    "text": "слушатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0139",
+    "text": "читатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0140",
+    "text": "автор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0141",
+    "text": "герой",
+    "rarity": "common"
+  },
+  {
+    "id": "w0142",
+    "text": "король",
+    "rarity": "common"
+  },
+  {
+    "id": "w0143",
+    "text": "королева",
+    "rarity": "common"
+  },
+  {
+    "id": "w0144",
+    "text": "принц",
+    "rarity": "common"
+  },
+  {
+    "id": "w0145",
+    "text": "принцесса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0146",
+    "text": "рыцарь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0147",
+    "text": "волшебник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0148",
+    "text": "великан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0149",
+    "text": "гном",
+    "rarity": "common"
+  },
+  {
+    "id": "w0150",
+    "text": "эльф",
+    "rarity": "common"
+  },
+  {
+    "id": "w0151",
+    "text": "фея",
+    "rarity": "common"
+  },
+  {
+    "id": "w0152",
+    "text": "дракон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0153",
+    "text": "единорог",
+    "rarity": "common"
+  },
+  {
+    "id": "w0154",
+    "text": "русалка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0155",
+    "text": "домовой",
+    "rarity": "common"
+  },
+  {
+    "id": "w0156",
+    "text": "леший",
+    "rarity": "common"
+  },
+  {
+    "id": "w0157",
+    "text": "водяной",
+    "rarity": "common"
+  },
+  {
+    "id": "w0158",
+    "text": "кощей",
+    "rarity": "common"
+  },
+  {
+    "id": "w0159",
+    "text": "богатырь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0160",
+    "text": "витязь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0161",
+    "text": "мудрец",
+    "rarity": "common"
+  },
+  {
+    "id": "w0162",
+    "text": "странник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0163",
+    "text": "путник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0164",
+    "text": "путешественник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0165",
+    "text": "исследователь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0166",
+    "text": "изобретатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0167",
+    "text": "мечтатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0168",
+    "text": "рассказчик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0169",
+    "text": "шут",
+    "rarity": "common"
+  },
+  {
+    "id": "w0170",
+    "text": "клоун",
+    "rarity": "common"
+  },
+  {
+    "id": "w0171",
+    "text": "фокусник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0172",
+    "text": "цирк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0173",
+    "text": "театр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0174",
+    "text": "кино",
+    "rarity": "common"
+  },
+  {
+    "id": "w0175",
+    "text": "сцена",
+    "rarity": "common"
+  },
+  {
+    "id": "w0176",
+    "text": "кулиса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0177",
+    "text": "занавес",
+    "rarity": "common"
+  },
+  {
+    "id": "w0178",
+    "text": "афиша",
+    "rarity": "common"
+  },
+  {
+    "id": "w0179",
+    "text": "билет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0180",
+    "text": "касса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0181",
+    "text": "зал",
+    "rarity": "common"
+  },
+  {
+    "id": "w0182",
+    "text": "балет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0183",
+    "text": "опера",
+    "rarity": "common"
+  },
+  {
+    "id": "w0184",
+    "text": "концерт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0185",
+    "text": "спектакль",
+    "rarity": "common"
+  },
+  {
+    "id": "w0186",
+    "text": "песня",
+    "rarity": "common"
+  },
+  {
+    "id": "w0187",
+    "text": "музыка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0188",
+    "text": "мелодия",
+    "rarity": "common"
+  },
+  {
+    "id": "w0189",
+    "text": "ритм",
+    "rarity": "common"
+  },
+  {
+    "id": "w0190",
+    "text": "нота",
+    "rarity": "common"
+  },
+  {
+    "id": "w0191",
+    "text": "аккорд",
+    "rarity": "common"
+  },
+  {
+    "id": "w0192",
+    "text": "голос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0193",
+    "text": "звук",
+    "rarity": "common"
+  },
+  {
+    "id": "w0194",
+    "text": "шёпот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0195",
+    "text": "крик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0196",
+    "text": "смех",
+    "rarity": "common"
+  },
+  {
+    "id": "w0197",
+    "text": "плач",
+    "rarity": "common"
+  },
+  {
+    "id": "w0198",
+    "text": "тишина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0199",
+    "text": "эхо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0200",
+    "text": "шум",
+    "rarity": "common"
+  },
+  {
+    "id": "w0201",
+    "text": "звон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0202",
+    "text": "гул",
+    "rarity": "common"
+  },
+  {
+    "id": "w0203",
+    "text": "стук",
+    "rarity": "common"
+  },
+  {
+    "id": "w0204",
+    "text": "скрип",
+    "rarity": "common"
+  },
+  {
+    "id": "w0205",
+    "text": "шорох",
+    "rarity": "common"
+  },
+  {
+    "id": "w0206",
+    "text": "шелест",
+    "rarity": "common"
+  },
+  {
+    "id": "w0207",
+    "text": "треск",
+    "rarity": "common"
+  },
+  {
+    "id": "w0208",
+    "text": "свист",
+    "rarity": "common"
+  },
+  {
+    "id": "w0209",
+    "text": "хлопок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0210",
+    "text": "грохот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0211",
+    "text": "рокот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0212",
+    "text": "плеск",
+    "rarity": "common"
+  },
+  {
+    "id": "w0213",
+    "text": "журчание",
+    "rarity": "common"
+  },
+  {
+    "id": "w0214",
+    "text": "пение",
+    "rarity": "common"
+  },
+  {
+    "id": "w0215",
+    "text": "дыхание",
+    "rarity": "common"
+  },
+  {
+    "id": "w0216",
+    "text": "сердце",
+    "rarity": "common"
+  },
+  {
+    "id": "w0217",
+    "text": "душа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0218",
+    "text": "мысль",
+    "rarity": "common"
+  },
+  {
+    "id": "w0219",
+    "text": "идея",
+    "rarity": "common"
+  },
+  {
+    "id": "w0220",
+    "text": "мечта",
+    "rarity": "common"
+  },
+  {
+    "id": "w0221",
+    "text": "желание",
+    "rarity": "common"
+  },
+  {
+    "id": "w0222",
+    "text": "надежда",
+    "rarity": "common"
+  },
+  {
+    "id": "w0223",
+    "text": "вера",
+    "rarity": "common"
+  },
+  {
+    "id": "w0224",
+    "text": "любовь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0225",
+    "text": "дружба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0226",
+    "text": "радость",
+    "rarity": "common"
+  },
+  {
+    "id": "w0227",
+    "text": "счастье",
+    "rarity": "common"
+  },
+  {
+    "id": "w0228",
+    "text": "грусть",
+    "rarity": "common"
+  },
+  {
+    "id": "w0229",
+    "text": "печаль",
+    "rarity": "common"
+  },
+  {
+    "id": "w0230",
+    "text": "тоска",
+    "rarity": "common"
+  },
+  {
+    "id": "w0231",
+    "text": "страх",
+    "rarity": "common"
+  },
+  {
+    "id": "w0232",
+    "text": "смелость",
+    "rarity": "common"
+  },
+  {
+    "id": "w0233",
+    "text": "доброта",
+    "rarity": "common"
+  },
+  {
+    "id": "w0234",
+    "text": "нежность",
+    "rarity": "common"
+  },
+  {
+    "id": "w0235",
+    "text": "забота",
+    "rarity": "common"
+  },
+  {
+    "id": "w0236",
+    "text": "помощь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0237",
+    "text": "поддержка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0238",
+    "text": "доверие",
+    "rarity": "common"
+  },
+  {
+    "id": "w0239",
+    "text": "уважение",
+    "rarity": "common"
+  },
+  {
+    "id": "w0240",
+    "text": "честь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0241",
+    "text": "совесть",
+    "rarity": "common"
+  },
+  {
+    "id": "w0242",
+    "text": "гордость",
+    "rarity": "common"
+  },
+  {
+    "id": "w0243",
+    "text": "скромность",
+    "rarity": "common"
+  },
+  {
+    "id": "w0244",
+    "text": "терпение",
+    "rarity": "common"
+  },
+  {
+    "id": "w0245",
+    "text": "усердие",
+    "rarity": "common"
+  },
+  {
+    "id": "w0246",
+    "text": "труд",
+    "rarity": "common"
+  },
+  {
+    "id": "w0247",
+    "text": "отдых",
+    "rarity": "common"
+  },
+  {
+    "id": "w0248",
+    "text": "сон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0249",
+    "text": "игра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0250",
+    "text": "шутка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0251",
+    "text": "улыбка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0252",
+    "text": "объятие",
+    "rarity": "common"
+  },
+  {
+    "id": "w0253",
+    "text": "поцелуй",
+    "rarity": "common"
+  },
+  {
+    "id": "w0254",
+    "text": "привет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0255",
+    "text": "прощание",
+    "rarity": "common"
+  },
+  {
+    "id": "w0256",
+    "text": "встреча",
+    "rarity": "common"
+  },
+  {
+    "id": "w0257",
+    "text": "беседа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0258",
+    "text": "разговор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0259",
+    "text": "спор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0260",
+    "text": "вопрос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0261",
+    "text": "ответ",
+    "rarity": "common"
+  },
+  {
+    "id": "w0262",
+    "text": "слово",
+    "rarity": "common"
+  },
+  {
+    "id": "w0263",
+    "text": "буква",
+    "rarity": "common"
+  },
+  {
+    "id": "w0264",
+    "text": "слог",
+    "rarity": "common"
+  },
+  {
+    "id": "w0265",
+    "text": "фраза",
+    "rarity": "common"
+  },
+  {
+    "id": "w0266",
+    "text": "предложение",
+    "rarity": "common"
+  },
+  {
+    "id": "w0267",
+    "text": "текст",
+    "rarity": "common"
+  },
+  {
+    "id": "w0268",
+    "text": "книга",
+    "rarity": "common"
+  },
+  {
+    "id": "w0269",
+    "text": "журнал",
+    "rarity": "common"
+  },
+  {
+    "id": "w0270",
+    "text": "газета",
+    "rarity": "common"
+  },
+  {
+    "id": "w0271",
+    "text": "тетрадь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0272",
+    "text": "блокнот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0273",
+    "text": "альбом",
+    "rarity": "common"
+  },
+  {
+    "id": "w0274",
+    "text": "дневник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0275",
+    "text": "письмо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0276",
+    "text": "открытка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0277",
+    "text": "конверт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0278",
+    "text": "марка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0279",
+    "text": "посылка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0280",
+    "text": "пакет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0281",
+    "text": "коробка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0282",
+    "text": "корзина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0283",
+    "text": "сумка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0284",
+    "text": "рюкзак",
+    "rarity": "common"
+  },
+  {
+    "id": "w0285",
+    "text": "чемодан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0286",
+    "text": "кошелёк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0287",
+    "text": "карман",
+    "rarity": "common"
+  },
+  {
+    "id": "w0288",
+    "text": "ключ",
+    "rarity": "common"
+  },
+  {
+    "id": "w0289",
+    "text": "замок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0290",
+    "text": "цепь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0291",
+    "text": "кольцо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0292",
+    "text": "браслет",
+    "rarity": "common"
+  },
+  {
+    "id": "w0293",
+    "text": "серьги",
+    "rarity": "common"
+  },
+  {
+    "id": "w0294",
+    "text": "ожерелье",
+    "rarity": "common"
+  },
+  {
+    "id": "w0295",
+    "text": "брошь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0296",
+    "text": "кулон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0297",
+    "text": "часы",
+    "rarity": "common"
+  },
+  {
+    "id": "w0298",
+    "text": "очки",
+    "rarity": "common"
+  },
+  {
+    "id": "w0299",
+    "text": "шляпа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0300",
+    "text": "шапка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0301",
+    "text": "кепка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0302",
+    "text": "панама",
+    "rarity": "common"
+  },
+  {
+    "id": "w0303",
+    "text": "платок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0304",
+    "text": "шарф",
+    "rarity": "common"
+  },
+  {
+    "id": "w0305",
+    "text": "варежка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0306",
+    "text": "перчатка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0307",
+    "text": "куртка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0308",
+    "text": "пальто",
+    "rarity": "common"
+  },
+  {
+    "id": "w0309",
+    "text": "плащ",
+    "rarity": "common"
+  },
+  {
+    "id": "w0310",
+    "text": "шуба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0311",
+    "text": "свитер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0312",
+    "text": "кофта",
+    "rarity": "common"
+  },
+  {
+    "id": "w0313",
+    "text": "рубашка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0314",
+    "text": "футболка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0315",
+    "text": "платье",
+    "rarity": "common"
+  },
+  {
+    "id": "w0316",
+    "text": "юбка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0317",
+    "text": "брюки",
+    "rarity": "common"
+  },
+  {
+    "id": "w0318",
+    "text": "джинсы",
+    "rarity": "common"
+  },
+  {
+    "id": "w0319",
+    "text": "шорты",
+    "rarity": "common"
+  },
+  {
+    "id": "w0320",
+    "text": "носок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0321",
+    "text": "сапог",
+    "rarity": "common"
+  },
+  {
+    "id": "w0322",
+    "text": "ботинок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0323",
+    "text": "туфля",
+    "rarity": "common"
+  },
+  {
+    "id": "w0324",
+    "text": "тапок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0325",
+    "text": "сандалия",
+    "rarity": "common"
+  },
+  {
+    "id": "w0326",
+    "text": "кроссовок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0327",
+    "text": "пояс",
+    "rarity": "common"
+  },
+  {
+    "id": "w0328",
+    "text": "ремень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0329",
+    "text": "пуговица",
+    "rarity": "common"
+  },
+  {
+    "id": "w0330",
+    "text": "молния",
+    "rarity": "common"
+  },
+  {
+    "id": "w0331",
+    "text": "воротник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0332",
+    "text": "рукав",
+    "rarity": "common"
+  },
+  {
+    "id": "w0333",
+    "text": "манжета",
+    "rarity": "common"
+  },
+  {
+    "id": "w0334",
+    "text": "подол",
+    "rarity": "common"
+  },
+  {
+    "id": "w0335",
+    "text": "ткань",
+    "rarity": "common"
+  },
+  {
+    "id": "w0336",
+    "text": "шёлк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0337",
+    "text": "шерсть",
+    "rarity": "common"
+  },
+  {
+    "id": "w0338",
+    "text": "лён",
+    "rarity": "common"
+  },
+  {
+    "id": "w0339",
+    "text": "бархат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0340",
+    "text": "атлас",
+    "rarity": "common"
+  },
+  {
+    "id": "w0341",
+    "text": "кружево",
+    "rarity": "common"
+  },
+  {
+    "id": "w0342",
+    "text": "нитка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0343",
+    "text": "игла",
+    "rarity": "common"
+  },
+  {
+    "id": "w0344",
+    "text": "булавка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0345",
+    "text": "ножницы",
+    "rarity": "common"
+  },
+  {
+    "id": "w0346",
+    "text": "напёрсток",
+    "rarity": "common"
+  },
+  {
+    "id": "w0347",
+    "text": "спица",
+    "rarity": "common"
+  },
+  {
+    "id": "w0348",
+    "text": "крючок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0349",
+    "text": "клубок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0350",
+    "text": "моток",
+    "rarity": "common"
+  },
+  {
+    "id": "w0351",
+    "text": "узел",
+    "rarity": "common"
+  },
+  {
+    "id": "w0352",
+    "text": "бант",
+    "rarity": "common"
+  },
+  {
+    "id": "w0353",
+    "text": "лента",
+    "rarity": "common"
+  },
+  {
+    "id": "w0354",
+    "text": "шнур",
+    "rarity": "common"
+  },
+  {
+    "id": "w0355",
+    "text": "верёвка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0356",
+    "text": "канат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0357",
+    "text": "трос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0358",
+    "text": "провод",
+    "rarity": "common"
+  },
+  {
+    "id": "w0359",
+    "text": "кабель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0360",
+    "text": "розетка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0361",
+    "text": "выключатель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0362",
+    "text": "лампа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0363",
+    "text": "люстра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0364",
+    "text": "фонарь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0365",
+    "text": "свеча",
+    "rarity": "common"
+  },
+  {
+    "id": "w0366",
+    "text": "спичка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0367",
+    "text": "зажигалка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0368",
+    "text": "огонь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0369",
+    "text": "пламя",
+    "rarity": "common"
+  },
+  {
+    "id": "w0370",
+    "text": "искра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0371",
+    "text": "уголь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0372",
+    "text": "пепел",
+    "rarity": "common"
+  },
+  {
+    "id": "w0373",
+    "text": "дым",
+    "rarity": "common"
+  },
+  {
+    "id": "w0374",
+    "text": "костёр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0375",
+    "text": "печь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0376",
+    "text": "камин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0377",
+    "text": "труба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0378",
+    "text": "батарея",
+    "rarity": "common"
+  },
+  {
+    "id": "w0379",
+    "text": "обогреватель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0380",
+    "text": "вентилятор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0381",
+    "text": "кондиционер",
+    "rarity": "common"
+  },
+  {
+    "id": "w0382",
+    "text": "холодильник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0383",
+    "text": "морозилка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0384",
+    "text": "плита",
+    "rarity": "common"
+  },
+  {
+    "id": "w0385",
+    "text": "духовка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0386",
+    "text": "чайник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0387",
+    "text": "кастрюля",
+    "rarity": "common"
+  },
+  {
+    "id": "w0388",
+    "text": "сковорода",
+    "rarity": "common"
+  },
+  {
+    "id": "w0389",
+    "text": "тарелка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0390",
+    "text": "миска",
+    "rarity": "common"
+  },
+  {
+    "id": "w0391",
+    "text": "чашка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0392",
+    "text": "кружка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0393",
+    "text": "стакан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0394",
+    "text": "бокал",
+    "rarity": "common"
+  },
+  {
+    "id": "w0395",
+    "text": "рюмка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0396",
+    "text": "ложка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0397",
+    "text": "вилка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0398",
+    "text": "нож",
+    "rarity": "common"
+  },
+  {
+    "id": "w0399",
+    "text": "половник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0400",
+    "text": "лопатка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0401",
+    "text": "дуршлаг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0402",
+    "text": "сито",
+    "rarity": "common"
+  },
+  {
+    "id": "w0403",
+    "text": "тёрка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0404",
+    "text": "скалка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0405",
+    "text": "доска",
+    "rarity": "common"
+  },
+  {
+    "id": "w0406",
+    "text": "поднос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0407",
+    "text": "салфетка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0408",
+    "text": "скатерть",
+    "rarity": "common"
+  },
+  {
+    "id": "w0409",
+    "text": "полотенце",
+    "rarity": "common"
+  },
+  {
+    "id": "w0410",
+    "text": "губка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0411",
+    "text": "мыло",
+    "rarity": "common"
+  },
+  {
+    "id": "w0412",
+    "text": "шампунь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0413",
+    "text": "щётка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0414",
+    "text": "расчёска",
+    "rarity": "common"
+  },
+  {
+    "id": "w0415",
+    "text": "бритва",
+    "rarity": "common"
+  },
+  {
+    "id": "w0416",
+    "text": "крем",
+    "rarity": "common"
+  },
+  {
+    "id": "w0417",
+    "text": "паста",
+    "rarity": "common"
+  },
+  {
+    "id": "w0418",
+    "text": "духи",
+    "rarity": "common"
+  },
+  {
+    "id": "w0419",
+    "text": "зеркало",
+    "rarity": "common"
+  },
+  {
+    "id": "w0420",
+    "text": "раковина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0421",
+    "text": "кран",
+    "rarity": "common"
+  },
+  {
+    "id": "w0422",
+    "text": "душ",
+    "rarity": "common"
+  },
+  {
+    "id": "w0423",
+    "text": "ванна",
+    "rarity": "common"
+  },
+  {
+    "id": "w0424",
+    "text": "таз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0425",
+    "text": "ведро",
+    "rarity": "common"
+  },
+  {
+    "id": "w0426",
+    "text": "швабра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0427",
+    "text": "веник",
+    "rarity": "common"
+  },
+  {
+    "id": "w0428",
+    "text": "совок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0429",
+    "text": "пылесос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0430",
+    "text": "утюг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0431",
+    "text": "машинка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0432",
+    "text": "сушилка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0433",
+    "text": "вешалка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0434",
+    "text": "шкаф",
+    "rarity": "common"
+  },
+  {
+    "id": "w0435",
+    "text": "комод",
+    "rarity": "common"
+  },
+  {
+    "id": "w0436",
+    "text": "полка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0437",
+    "text": "диван",
+    "rarity": "common"
+  },
+  {
+    "id": "w0438",
+    "text": "кресло",
+    "rarity": "common"
+  },
+  {
+    "id": "w0439",
+    "text": "кровать",
+    "rarity": "common"
+  },
+  {
+    "id": "w0440",
+    "text": "матрас",
+    "rarity": "common"
+  },
+  {
+    "id": "w0441",
+    "text": "подушка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0442",
+    "text": "одеяло",
+    "rarity": "common"
+  },
+  {
+    "id": "w0443",
+    "text": "простыня",
+    "rarity": "common"
+  },
+  {
+    "id": "w0444",
+    "text": "покрывало",
+    "rarity": "common"
+  },
+  {
+    "id": "w0445",
+    "text": "ковёр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0446",
+    "text": "коврик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0447",
+    "text": "штора",
+    "rarity": "common"
+  },
+  {
+    "id": "w0448",
+    "text": "гардина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0449",
+    "text": "карниз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0450",
+    "text": "обои",
+    "rarity": "common"
+  },
+  {
+    "id": "w0451",
+    "text": "краска",
+    "rarity": "common"
+  },
+  {
+    "id": "w0452",
+    "text": "кисть",
+    "rarity": "common"
+  },
+  {
+    "id": "w0453",
+    "text": "валик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0454",
+    "text": "лак",
+    "rarity": "common"
+  },
+  {
+    "id": "w0455",
+    "text": "клей",
+    "rarity": "common"
+  },
+  {
+    "id": "w0456",
+    "text": "гвоздь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0457",
+    "text": "шуруп",
+    "rarity": "common"
+  },
+  {
+    "id": "w0458",
+    "text": "болт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0459",
+    "text": "гайка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0460",
+    "text": "шайба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0461",
+    "text": "молоток",
+    "rarity": "common"
+  },
+  {
+    "id": "w0462",
+    "text": "отвёртка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0463",
+    "text": "пила",
+    "rarity": "common"
+  },
+  {
+    "id": "w0464",
+    "text": "топор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0465",
+    "text": "лопата",
+    "rarity": "common"
+  },
+  {
+    "id": "w0466",
+    "text": "грабли",
+    "rarity": "common"
+  },
+  {
+    "id": "w0467",
+    "text": "вилы",
+    "rarity": "common"
+  },
+  {
+    "id": "w0468",
+    "text": "тяпка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0469",
+    "text": "мотыга",
+    "rarity": "common"
+  },
+  {
+    "id": "w0470",
+    "text": "секатор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0471",
+    "text": "лейка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0472",
+    "text": "шланг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0473",
+    "text": "насос",
+    "rarity": "common"
+  },
+  {
+    "id": "w0474",
+    "text": "бочка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0475",
+    "text": "бак",
+    "rarity": "common"
+  },
+  {
+    "id": "w0476",
+    "text": "канистра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0477",
+    "text": "бутылка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0478",
+    "text": "банка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0479",
+    "text": "кувшин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0480",
+    "text": "ваза",
+    "rarity": "common"
+  },
+  {
+    "id": "w0481",
+    "text": "горшок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0482",
+    "text": "кашпо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0483",
+    "text": "блюдце",
+    "rarity": "common"
+  },
+  {
+    "id": "w0484",
+    "text": "сахарница",
+    "rarity": "common"
+  },
+  {
+    "id": "w0485",
+    "text": "солонка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0486",
+    "text": "перечница",
+    "rarity": "common"
+  },
+  {
+    "id": "w0487",
+    "text": "хлебница",
+    "rarity": "common"
+  },
+  {
+    "id": "w0488",
+    "text": "маслёнка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0489",
+    "text": "сервиз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0490",
+    "text": "фарфор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0491",
+    "text": "стекло",
+    "rarity": "common"
+  },
+  {
+    "id": "w0492",
+    "text": "хрусталь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0493",
+    "text": "металл",
+    "rarity": "common"
+  },
+  {
+    "id": "w0494",
+    "text": "железо",
+    "rarity": "common"
+  },
+  {
+    "id": "w0495",
+    "text": "медь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0496",
+    "text": "олово",
+    "rarity": "common"
+  },
+  {
+    "id": "w0497",
+    "text": "свинец",
+    "rarity": "common"
+  },
+  {
+    "id": "w0498",
+    "text": "цинк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0499",
+    "text": "никель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0500",
+    "text": "алюминий",
+    "rarity": "common"
+  },
+  {
+    "id": "w0501",
+    "text": "серебро",
+    "rarity": "common"
+  },
+  {
+    "id": "w0502",
+    "text": "золото",
+    "rarity": "common"
+  },
+  {
+    "id": "w0503",
+    "text": "платина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0504",
+    "text": "бронза",
+    "rarity": "common"
+  },
+  {
+    "id": "w0505",
+    "text": "латунь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0506",
+    "text": "сталь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0507",
+    "text": "чугун",
+    "rarity": "common"
+  },
+  {
+    "id": "w0508",
+    "text": "бетон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0509",
+    "text": "кирпич",
+    "rarity": "common"
+  },
+  {
+    "id": "w0510",
+    "text": "цемент",
+    "rarity": "common"
+  },
+  {
+    "id": "w0511",
+    "text": "глина",
+    "rarity": "common"
+  },
+  {
+    "id": "w0512",
+    "text": "гипс",
+    "rarity": "common"
+  },
+  {
+    "id": "w0513",
+    "text": "мрамор",
+    "rarity": "common"
+  },
+  {
+    "id": "w0514",
+    "text": "гранит",
+    "rarity": "common"
+  },
+  {
+    "id": "w0515",
+    "text": "базальт",
+    "rarity": "common"
+  },
+  {
+    "id": "w0516",
+    "text": "кварц",
+    "rarity": "common"
+  },
+  {
+    "id": "w0517",
+    "text": "кремень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0518",
+    "text": "слюда",
+    "rarity": "common"
+  },
+  {
+    "id": "w0519",
+    "text": "янтарь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0520",
+    "text": "жемчуг",
+    "rarity": "common"
+  },
+  {
+    "id": "w0521",
+    "text": "алмаз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0522",
+    "text": "рубин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0523",
+    "text": "сапфир",
+    "rarity": "common"
+  },
+  {
+    "id": "w0524",
+    "text": "изумруд",
+    "rarity": "common"
+  },
+  {
+    "id": "w0525",
+    "text": "топаз",
+    "rarity": "common"
+  },
+  {
+    "id": "w0526",
+    "text": "аметист",
+    "rarity": "common"
+  },
+  {
+    "id": "w0527",
+    "text": "опал",
+    "rarity": "common"
+  },
+  {
+    "id": "w0528",
+    "text": "агат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0529",
+    "text": "бирюза",
+    "rarity": "common"
+  },
+  {
+    "id": "w0530",
+    "text": "малахит",
+    "rarity": "common"
+  },
+  {
+    "id": "w0531",
+    "text": "яшма",
+    "rarity": "common"
+  },
+  {
+    "id": "w0532",
+    "text": "нефрит",
+    "rarity": "common"
+  },
+  {
+    "id": "w0533",
+    "text": "оникс",
+    "rarity": "common"
+  },
+  {
+    "id": "w0534",
+    "text": "турмалин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0535",
+    "text": "гранат",
+    "rarity": "common"
+  },
+  {
+    "id": "w0536",
+    "text": "коралл",
+    "rarity": "common"
+  },
+  {
+    "id": "w0537",
+    "text": "ракушка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0538",
+    "text": "улитка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0539",
+    "text": "черепаха",
+    "rarity": "common"
+  },
+  {
+    "id": "w0540",
+    "text": "ящерица",
+    "rarity": "common"
+  },
+  {
+    "id": "w0541",
+    "text": "змея",
+    "rarity": "common"
+  },
+  {
+    "id": "w0542",
+    "text": "крокодил",
+    "rarity": "common"
+  },
+  {
+    "id": "w0543",
+    "text": "лягушка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0544",
+    "text": "жаба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0545",
+    "text": "тритон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0546",
+    "text": "саламандра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0547",
+    "text": "рыба",
+    "rarity": "common"
+  },
+  {
+    "id": "w0548",
+    "text": "акула",
+    "rarity": "common"
+  },
+  {
+    "id": "w0549",
+    "text": "кит",
+    "rarity": "common"
+  },
+  {
+    "id": "w0550",
+    "text": "дельфин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0551",
+    "text": "касатка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0552",
+    "text": "тюлень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0553",
+    "text": "морж",
+    "rarity": "common"
+  },
+  {
+    "id": "w0554",
+    "text": "пингвин",
+    "rarity": "common"
+  },
+  {
+    "id": "w0555",
+    "text": "медведь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0556",
+    "text": "волк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0557",
+    "text": "лиса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0558",
+    "text": "заяц",
+    "rarity": "common"
+  },
+  {
+    "id": "w0559",
+    "text": "кролик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0560",
+    "text": "белка",
+    "rarity": "common"
+  },
+  {
+    "id": "w0561",
+    "text": "ёж",
+    "rarity": "common"
+  },
+  {
+    "id": "w0562",
+    "text": "крот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0563",
+    "text": "мышь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0564",
+    "text": "крыса",
+    "rarity": "common"
+  },
+  {
+    "id": "w0565",
+    "text": "хомяк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0566",
+    "text": "суслик",
+    "rarity": "common"
+  },
+  {
+    "id": "w0567",
+    "text": "бурундук",
+    "rarity": "common"
+  },
+  {
+    "id": "w0568",
+    "text": "бобр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0569",
+    "text": "выдра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0570",
+    "text": "барсук",
+    "rarity": "common"
+  },
+  {
+    "id": "w0571",
+    "text": "енот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0572",
+    "text": "хорёк",
+    "rarity": "common"
+  },
+  {
+    "id": "w0573",
+    "text": "куница",
+    "rarity": "common"
+  },
+  {
+    "id": "w0574",
+    "text": "соболь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0575",
+    "text": "рысь",
+    "rarity": "common"
+  },
+  {
+    "id": "w0576",
+    "text": "тигр",
+    "rarity": "common"
+  },
+  {
+    "id": "w0577",
+    "text": "лев",
+    "rarity": "common"
+  },
+  {
+    "id": "w0578",
+    "text": "леопард",
+    "rarity": "common"
+  },
+  {
+    "id": "w0579",
+    "text": "гепард",
+    "rarity": "common"
+  },
+  {
+    "id": "w0580",
+    "text": "пантера",
+    "rarity": "common"
+  },
+  {
+    "id": "w0581",
+    "text": "пума",
+    "rarity": "common"
+  },
+  {
+    "id": "w0582",
+    "text": "ягуар",
+    "rarity": "common"
+  },
+  {
+    "id": "w0583",
+    "text": "слон",
+    "rarity": "common"
+  },
+  {
+    "id": "w0584",
+    "text": "носорог",
+    "rarity": "common"
+  },
+  {
+    "id": "w0585",
+    "text": "бегемот",
+    "rarity": "common"
+  },
+  {
+    "id": "w0586",
+    "text": "жираф",
+    "rarity": "common"
+  },
+  {
+    "id": "w0587",
+    "text": "зебра",
+    "rarity": "common"
+  },
+  {
+    "id": "w0588",
+    "text": "антилопа",
+    "rarity": "common"
+  },
+  {
+    "id": "w0589",
+    "text": "газель",
+    "rarity": "common"
+  },
+  {
+    "id": "w0590",
+    "text": "олень",
+    "rarity": "common"
+  },
+  {
+    "id": "w0591",
+    "text": "лось",
+    "rarity": "common"
+  },
+  {
+    "id": "w0592",
+    "text": "косуля",
+    "rarity": "common"
+  },
+  {
+    "id": "w0593",
+    "text": "кабан",
+    "rarity": "common"
+  },
+  {
+    "id": "w0594",
+    "text": "свинья",
+    "rarity": "common"
+  },
+  {
+    "id": "w0595",
+    "text": "корова",
+    "rarity": "common"
+  },
+  {
+    "id": "w0596",
+    "text": "бык",
+    "rarity": "common"
+  },
+  {
+    "id": "w0597",
+    "text": "телёнок",
+    "rarity": "common"
+  },
+  {
+    "id": "w0598",
+    "text": "коза",
+    "rarity": "common"
+  },
+  {
+    "id": "w0599",
+    "text": "козёл",
+    "rarity": "common"
+  },
+  {
+    "id": "w0600",
+    "text": "овца",
+    "rarity": "common"
+  },
+  {
+    "id": "w0601",
+    "text": "баран",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0602",
+    "text": "ягнёнок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0603",
+    "text": "лошадь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0604",
+    "text": "конь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0605",
+    "text": "жеребёнок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0606",
+    "text": "осёл",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0607",
+    "text": "мул",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0608",
+    "text": "верблюд",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0609",
+    "text": "лама",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0610",
+    "text": "альпака",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0611",
+    "text": "обезьяна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0612",
+    "text": "горилла",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0613",
+    "text": "шимпанзе",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0614",
+    "text": "орангутан",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0615",
+    "text": "гиббон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0616",
+    "text": "макака",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0617",
+    "text": "лемур",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0618",
+    "text": "коала",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0619",
+    "text": "кенгуру",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0620",
+    "text": "вомбат",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0621",
+    "text": "утконос",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0622",
+    "text": "ехидна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0623",
+    "text": "ленивец",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0624",
+    "text": "муравьед",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0625",
+    "text": "броненосец",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0626",
+    "text": "опоссум",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0627",
+    "text": "мангуст",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0628",
+    "text": "сурикат",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0629",
+    "text": "гиена",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0630",
+    "text": "шакал",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0631",
+    "text": "койот",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0632",
+    "text": "бизон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0633",
+    "text": "буйвол",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0634",
+    "text": "зубр",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0635",
+    "text": "як",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0636",
+    "text": "овцебык",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0637",
+    "text": "север",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0638",
+    "text": "тундра",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0639",
+    "text": "тайга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0640",
+    "text": "степь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0641",
+    "text": "пустыня",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0642",
+    "text": "саванна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0643",
+    "text": "джунгли",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0644",
+    "text": "болото",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0645",
+    "text": "овраг",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0646",
+    "text": "ущелье",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0647",
+    "text": "каньон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0648",
+    "text": "пещера",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0649",
+    "text": "грот",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0650",
+    "text": "скала",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0651",
+    "text": "утёс",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0652",
+    "text": "обрыв",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0653",
+    "text": "водопад",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0654",
+    "text": "ручей",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0655",
+    "text": "родник",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0656",
+    "text": "ключик",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0657",
+    "text": "пруд",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0658",
+    "text": "залив",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0659",
+    "text": "бухта",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0660",
+    "text": "пролив",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0661",
+    "text": "лагуна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0662",
+    "text": "риф",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0663",
+    "text": "атолл",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0664",
+    "text": "архипелаг",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0665",
+    "text": "полуостров",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0666",
+    "text": "материк",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0667",
+    "text": "континент",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0668",
+    "text": "планета",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0669",
+    "text": "комета",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0670",
+    "text": "астероид",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0671",
+    "text": "метеорит",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0672",
+    "text": "спутник",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0673",
+    "text": "орбита",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0674",
+    "text": "космос",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0675",
+    "text": "галактика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0676",
+    "text": "вселенная",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0677",
+    "text": "туманность",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0678",
+    "text": "созвездие",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0679",
+    "text": "затмение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0680",
+    "text": "сияние",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0681",
+    "text": "радуга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0682",
+    "text": "зарница",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0683",
+    "text": "гром",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0684",
+    "text": "гроза",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0685",
+    "text": "ливень",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0686",
+    "text": "град",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0687",
+    "text": "метель",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0688",
+    "text": "вьюга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0689",
+    "text": "пурга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0690",
+    "text": "позёмка",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0691",
+    "text": "иней",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0692",
+    "text": "изморозь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0693",
+    "text": "снежинка",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0694",
+    "text": "сугроб",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0695",
+    "text": "сосулька",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0696",
+    "text": "оттепель",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0697",
+    "text": "гололёд",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0698",
+    "text": "слякоть",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0699",
+    "text": "лужа",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0700",
+    "text": "капля",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0701",
+    "text": "брызга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0702",
+    "text": "волна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0703",
+    "text": "прилив",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0704",
+    "text": "отлив",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0705",
+    "text": "шторм",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0706",
+    "text": "буря",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0707",
+    "text": "ураган",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0708",
+    "text": "смерч",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0709",
+    "text": "циклон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0710",
+    "text": "бриз",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0711",
+    "text": "муссон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0712",
+    "text": "пассат",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0713",
+    "text": "зной",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0714",
+    "text": "засуха",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0715",
+    "text": "наводнение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0716",
+    "text": "паводок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0717",
+    "text": "половодье",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0718",
+    "text": "ледоход",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0719",
+    "text": "лавина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0720",
+    "text": "сель",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0721",
+    "text": "оползень",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0722",
+    "text": "землетрясение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0723",
+    "text": "вулкан",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0724",
+    "text": "кратер",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0725",
+    "text": "лава",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0726",
+    "text": "магма",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0727",
+    "text": "гейзер",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0728",
+    "text": "источник",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0729",
+    "text": "оазис",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0730",
+    "text": "дюна",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0731",
+    "text": "бархан",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0732",
+    "text": "мираж",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0733",
+    "text": "горизонт",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0734",
+    "text": "даль",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0735",
+    "text": "простор",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0736",
+    "text": "ширь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0737",
+    "text": "глубина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0738",
+    "text": "высота",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0739",
+    "text": "длина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0740",
+    "text": "ширина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0741",
+    "text": "толщина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0742",
+    "text": "размер",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0743",
+    "text": "форма",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0744",
+    "text": "круг",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0745",
+    "text": "овал",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0746",
+    "text": "квадрат",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0747",
+    "text": "треугольник",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0748",
+    "text": "ромб",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0749",
+    "text": "трапеция",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0750",
+    "text": "многоугольник",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0751",
+    "text": "шар",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0752",
+    "text": "куб",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0753",
+    "text": "конус",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0754",
+    "text": "цилиндр",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0755",
+    "text": "пирамида",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0756",
+    "text": "призма",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0757",
+    "text": "спираль",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0758",
+    "text": "дуга",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0759",
+    "text": "линия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0760",
+    "text": "точка",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0761",
+    "text": "отрезок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0762",
+    "text": "луч",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0763",
+    "text": "угол",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0764",
+    "text": "грань",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0765",
+    "text": "ребро",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0766",
+    "text": "вершина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0767",
+    "text": "основание",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0768",
+    "text": "центр",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0769",
+    "text": "радиус",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0770",
+    "text": "диаметр",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0771",
+    "text": "окружность",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0772",
+    "text": "периметр",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0773",
+    "text": "площадь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0774",
+    "text": "объём",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0775",
+    "text": "число",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0776",
+    "text": "цифра",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0777",
+    "text": "сумма",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0778",
+    "text": "разность",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0779",
+    "text": "произведение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0780",
+    "text": "частное",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0781",
+    "text": "дробь",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0782",
+    "text": "процент",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0783",
+    "text": "степень",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0784",
+    "text": "корень",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0785",
+    "text": "уравнение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0786",
+    "text": "задача",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0787",
+    "text": "пример",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0788",
+    "text": "решение",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0789",
+    "text": "правило",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0790",
+    "text": "формула",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0791",
+    "text": "теорема",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0792",
+    "text": "аксиома",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0793",
+    "text": "доказательство",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0794",
+    "text": "гипотеза",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0795",
+    "text": "теория",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0796",
+    "text": "закон",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0797",
+    "text": "наука",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0798",
+    "text": "физика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0799",
+    "text": "химия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0800",
+    "text": "биология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0801",
+    "text": "география",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0802",
+    "text": "история",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0803",
+    "text": "литература",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0804",
+    "text": "математика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0805",
+    "text": "геометрия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0806",
+    "text": "алгебра",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0807",
+    "text": "астрономия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0808",
+    "text": "геология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0809",
+    "text": "экология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0810",
+    "text": "ботаника",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0811",
+    "text": "зоология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0812",
+    "text": "анатомия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0813",
+    "text": "медицина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0814",
+    "text": "философия",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0815",
+    "text": "психология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0816",
+    "text": "социология",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0817",
+    "text": "экономика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0818",
+    "text": "политика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0819",
+    "text": "культура",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0820",
+    "text": "искусство",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0821",
+    "text": "архитектура",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0822",
+    "text": "скульптура",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0823",
+    "text": "живопись",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0824",
+    "text": "графика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0825",
+    "text": "фотография",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0826",
+    "text": "керамика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0827",
+    "text": "мозаика",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0828",
+    "text": "фреска",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0829",
+    "text": "витраж",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0830",
+    "text": "гравюра",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0831",
+    "text": "орнамент",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0832",
+    "text": "узор",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0833",
+    "text": "рисунок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0834",
+    "text": "эскиз",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0835",
+    "text": "набросок",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0836",
+    "text": "портрет",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0837",
+    "text": "пейзаж",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0838",
+    "text": "натюрморт",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0839",
+    "text": "картина",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0840",
+    "text": "полотно",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0841",
+    "text": "холст",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0842",
+    "text": "палитра",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0843",
+    "text": "мольберт",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0844",
+    "text": "рама",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0845",
+    "text": "выставка",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0846",
+    "text": "галерея",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0847",
+    "text": "музей",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0848",
+    "text": "экспонат",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0849",
+    "text": "коллекция",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0850",
+    "text": "архив",
+    "rarity": "rare"
+  },
+  {
+    "id": "w0851",
+    "text": "рукопись",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0852",
+    "text": "свиток",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0853",
+    "text": "пергамент",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0854",
+    "text": "папирус",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0855",
+    "text": "чернила",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0856",
+    "text": "перо",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0857",
+    "text": "карандаш",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0858",
+    "text": "ручка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0859",
+    "text": "фломастер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0860",
+    "text": "маркер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0861",
+    "text": "мел",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0862",
+    "text": "угольник",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0863",
+    "text": "линейка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0864",
+    "text": "циркуль",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0865",
+    "text": "транспортир",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0866",
+    "text": "ластик",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0867",
+    "text": "точилка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0868",
+    "text": "пенал",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0869",
+    "text": "папка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0870",
+    "text": "скоросшиватель",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0871",
+    "text": "скрепка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0872",
+    "text": "степлер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0873",
+    "text": "дырокол",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0874",
+    "text": "принтер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0875",
+    "text": "сканер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0876",
+    "text": "копир",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0877",
+    "text": "компьютер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0878",
+    "text": "ноутбук",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0879",
+    "text": "планшет",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0880",
+    "text": "телефон",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0881",
+    "text": "смартфон",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0882",
+    "text": "экран",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0883",
+    "text": "монитор",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0884",
+    "text": "клавиатура",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0885",
+    "text": "мышка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0886",
+    "text": "тачпад",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0887",
+    "text": "процессор",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0888",
+    "text": "память",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0889",
+    "text": "диск",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0890",
+    "text": "флешка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0891",
+    "text": "сервер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0892",
+    "text": "сеть",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0893",
+    "text": "интернет",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0894",
+    "text": "сайт",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0895",
+    "text": "страница",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0896",
+    "text": "ссылка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0897",
+    "text": "браузер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0898",
+    "text": "вкладка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0899",
+    "text": "программа",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0900",
+    "text": "приложение",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0901",
+    "text": "файл",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0902",
+    "text": "каталог",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0903",
+    "text": "документ",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0904",
+    "text": "таблица",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0905",
+    "text": "диаграмма",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0906",
+    "text": "график",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0907",
+    "text": "схема",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0908",
+    "text": "чертёж",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0909",
+    "text": "проект",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0910",
+    "text": "план",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0911",
+    "text": "карта",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0912",
+    "text": "глобус",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0913",
+    "text": "компас",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0914",
+    "text": "бинокль",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0915",
+    "text": "телескоп",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0916",
+    "text": "микроскоп",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0917",
+    "text": "лупа",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0918",
+    "text": "объектив",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0919",
+    "text": "камера",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0920",
+    "text": "штатив",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0921",
+    "text": "вспышка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0922",
+    "text": "батарейка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0923",
+    "text": "аккумулятор",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0924",
+    "text": "зарядка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0925",
+    "text": "наушник",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0926",
+    "text": "микрофон",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0927",
+    "text": "динамик",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0928",
+    "text": "колонка",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0929",
+    "text": "радиоприёмник",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0930",
+    "text": "телевизор",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0931",
+    "text": "пульт",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0932",
+    "text": "антенна",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0933",
+    "text": "сигнал",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0934",
+    "text": "частота",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0935",
+    "text": "передатчик",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0936",
+    "text": "приёмник",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0937",
+    "text": "датчик",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0938",
+    "text": "сенсор",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0939",
+    "text": "робот",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0940",
+    "text": "дрон",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0941",
+    "text": "ракета",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0942",
+    "text": "самолёт",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0943",
+    "text": "вертолёт",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0944",
+    "text": "дирижабль",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0945",
+    "text": "аэростат",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0946",
+    "text": "парашют",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0947",
+    "text": "планер",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0948",
+    "text": "аэропорт",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0949",
+    "text": "аэродром",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0950",
+    "text": "вокзал",
+    "rarity": "epic"
+  },
+  {
+    "id": "w0951",
+    "text": "вечность",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0952",
+    "text": "бесконечность",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0953",
+    "text": "вдохновение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0954",
+    "text": "озарение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0955",
+    "text": "судьба",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0956",
+    "text": "предназначение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0957",
+    "text": "чудо",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0958",
+    "text": "таинство",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0959",
+    "text": "волшебство",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0960",
+    "text": "магия",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0961",
+    "text": "алхимия",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0962",
+    "text": "пророчество",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0963",
+    "text": "откровение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0964",
+    "text": "прозрение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0965",
+    "text": "гармония",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0966",
+    "text": "симфония",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0967",
+    "text": "легенда",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0968",
+    "text": "сингулярность",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0969",
+    "text": "сверхновая",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0970",
+    "text": "пульсар",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0971",
+    "text": "квазар",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0972",
+    "text": "гравитация",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0973",
+    "text": "левитация",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0974",
+    "text": "телепортация",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0975",
+    "text": "метаморфоза",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0976",
+    "text": "апофеоз",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0977",
+    "text": "триумф",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0978",
+    "text": "величие",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0979",
+    "text": "бессмертие",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0980",
+    "text": "мироздание",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0981",
+    "text": "эмпирей",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0982",
+    "text": "эликсир",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0983",
+    "text": "амброзия",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0984",
+    "text": "панацея",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0985",
+    "text": "квинтэссенция",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0986",
+    "text": "благодать",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0987",
+    "text": "созидание",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0988",
+    "text": "свершение",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0989",
+    "text": "сокровище",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0990",
+    "text": "реликвия",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0991",
+    "text": "артефакт",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0992",
+    "text": "феникс",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0993",
+    "text": "василиск",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0994",
+    "text": "грифон",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0995",
+    "text": "пегас",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0996",
+    "text": "левиафан",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0997",
+    "text": "серафим",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0998",
+    "text": "демиург",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w0999",
+    "text": "аврора",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w1000",
+    "text": "невесомость",
+    "rarity": "legendary"
+  },
+  {
+    "id": "w1001",
+    "text": "вкусность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1002",
+    "text": "прекрасность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1003",
+    "text": "интересность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1004",
+    "text": "невероятность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1005",
+    "text": "необычность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1006",
+    "text": "забавность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1007",
+    "text": "смешность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1008",
+    "text": "прикольность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1009",
+    "text": "мемность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1010",
+    "text": "ламповость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1011",
+    "text": "уютность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1012",
+    "text": "милость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1013",
+    "text": "миловидность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1014",
+    "text": "няшность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1015",
+    "text": "кавайность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1016",
+    "text": "пушистость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1017",
+    "text": "мягкость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1018",
+    "text": "сладость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1019",
+    "text": "солёность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1020",
+    "text": "кислотность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1021",
+    "text": "острость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1022",
+    "text": "пряность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1023",
+    "text": "сочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1024",
+    "text": "хрусткость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1025",
+    "text": "рассыпчатость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1026",
+    "text": "сливочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1027",
+    "text": "карамельность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1028",
+    "text": "шоколадность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1029",
+    "text": "ванильность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1030",
+    "text": "фруктовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1031",
+    "text": "ягодность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1032",
+    "text": "сливовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1033",
+    "text": "персиковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1034",
+    "text": "абрикосовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1035",
+    "text": "яблочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1036",
+    "text": "лимонность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1037",
+    "text": "апельсиновость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1038",
+    "text": "банановость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1039",
+    "text": "кокосовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1040",
+    "text": "медовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1041",
+    "text": "сахарность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1042",
+    "text": "сиропность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1043",
+    "text": "зефирность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1044",
+    "text": "мармеладность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1045",
+    "text": "вафельность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1046",
+    "text": "печеньковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1047",
+    "text": "пончиковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1048",
+    "text": "бубликовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1049",
+    "text": "пирожковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1050",
+    "text": "тортиковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1051",
+    "text": "кексовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1052",
+    "text": "булочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1053",
+    "text": "блинность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1054",
+    "text": "пельменность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1055",
+    "text": "вареничность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1056",
+    "text": "шашлычность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1057",
+    "text": "котлетность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1058",
+    "text": "сырность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1059",
+    "text": "творожность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1060",
+    "text": "молочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1061",
+    "text": "йогуртность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1062",
+    "text": "кофейность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1063",
+    "text": "чайность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1064",
+    "text": "какаовость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1065",
+    "text": "кисельность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1066",
+    "text": "компотность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1067",
+    "text": "морсность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1068",
+    "text": "лимонадность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1069",
+    "text": "квасность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1070",
+    "text": "огуречность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1071",
+    "text": "помидорность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1072",
+    "text": "картофельность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1073",
+    "text": "морковность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1074",
+    "text": "тыквенность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1075",
+    "text": "капустность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1076",
+    "text": "грибность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1077",
+    "text": "ореховость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1078",
+    "text": "миндальность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1079",
+    "text": "фисташковость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1080",
+    "text": "клубничность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1081",
+    "text": "малиновость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1082",
+    "text": "черничность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1083",
+    "text": "вишнёвость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1084",
+    "text": "смородиновость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1085",
+    "text": "арбузность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1086",
+    "text": "дынность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1087",
+    "text": "ананасность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1088",
+    "text": "манговость",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1089",
+    "text": "сказочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1090",
+    "text": "загадочность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1091",
+    "text": "таинственность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1092",
+    "text": "чудесность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1093",
+    "text": "волшебность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1094",
+    "text": "фантастичность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1095",
+    "text": "космичность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1096",
+    "text": "звёздность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1097",
+    "text": "лунность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1098",
+    "text": "солнечность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1099",
+    "text": "облачность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1100",
+    "text": "радужность",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1101",
+    "text": "жинка",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1102",
+    "text": "друн",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1103",
+    "text": "ч",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1104",
+    "text": "меллстрой",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1105",
+    "text": "боров",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1106",
+    "text": "литвин",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1107",
+    "text": "сыр",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1108",
+    "text": "дод",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1109",
+    "text": "прадод",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1110",
+    "text": "бэбка",
+    "rarity": "interesting"
+  },
+  {
+    "id": "w1111",
+    "text": "драздроперма",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1112",
+    "text": "хуй",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1113",
+    "text": "Мишенька",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1114",
+    "text": "долбакюй",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1115",
+    "text": "маразмот",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1116",
+    "text": "хуесосность",
+    "rarity": "insane"
+  },
+  {
+    "id": "w1117",
+    "text": "очкодав",
+    "rarity": "insane"
+  }
+]

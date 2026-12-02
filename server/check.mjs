@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {createHmac} from 'node:crypto';
+import {verifyTelegram} from './auth.mjs';
+const token='test-only-token',now=1800000000;
+const params=new URLSearchParams({auth_date:String(now),user:JSON.stringify({id:123,first_name:'Тест',username:'tester'}),query_id:'test'});
+const data=[...params].sort().map(([k,v])=>`${k}=${v}`).join('\n');
+const secret=createHmac('sha256','WebAppData').update(token).digest();
+params.set('hash',createHmac('sha256',secret).update(data).digest('hex'));
+assert.equal((await verifyTelegram(params.toString(),token,now)).id,123);
+await assert.rejects(verifyTelegram(params.toString(),token,now+86401));
+await assert.rejects(verifyTelegram(params.toString(),token,now-61));
+await assert.rejects(verifyTelegram(params.toString().replace('test','fake'),token,now));
+await assert.rejects(verifyTelegram(params.toString()+'&auth_date='+now,token,now));
+console.log('PASS: Telegram signature, tampering, expiry, future date, duplicate fields');

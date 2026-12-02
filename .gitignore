@@ -1,0 +1,7 @@
+.sites/
+*.tar.gz
+*.zip
+.dev.vars*
+.env*
+node_modules/
+.wrangler/

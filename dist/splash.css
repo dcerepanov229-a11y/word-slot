@@ -1,0 +1,30 @@
+body.entering{overflow:hidden}
+body.entering main{opacity:0}
+body.splash-exiting main{animation:splash-menu-in .4s ease-out .25s both}
+.splash{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:auto;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--acid),transparent 90%),transparent 65%),#101114;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
+.splash-content{width:min(680px,100%);text-align:center}
+.splash-logo{font-size:clamp(50px,12vw,80px);font-weight:900;letter-spacing:-4px;line-height:1.2}
+.splash-logo span{color:var(--acid);display:inline-block;margin-left:8px}
+.splash-tagline{font-size:12px;letter-spacing:2px;color:#a6a8ad;margin:20px 0 32px}
+.splash-machine{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:linear-gradient(140deg,#4a4b41,#24262b 45%,#4a4b41);border:1px solid #6c7054;border-radius:20px;padding:12px;box-shadow:0 20px 80px #0009,0 0 45px color-mix(in srgb,var(--acid),transparent 94%)}
+.splash-reel{height:192px;overflow:hidden;border-radius:10px;background:#111216;position:relative}
+.splash-reel::after{content:'';position:absolute;inset:0;background:linear-gradient(#111216e8,transparent 36%,transparent 64%,#111216e8);pointer-events:none;z-index:2}
+.splash-track{will-change:transform}
+.splash-track span{display:flex;align-items:center;justify-content:center;height:64px;padding:0 5px;font-weight:700;font-size:clamp(12px,2.6vw,23px);line-height:1.15;overflow-wrap:anywhere;letter-spacing:-.4px}
+.rolling .splash-track{animation:splash-roll .26s linear infinite}
+.rolling .splash-reel:nth-child(2) .splash-track{animation-duration:.31s;animation-direction:reverse}
+.rolling .splash-reel:nth-child(3) .splash-track{animation-duration:.22s}
+.rolling .splash-machine{animation:splash-breathe 1s ease-in-out infinite;will-change:transform}
+.splash.exiting{overflow:hidden;pointer-events:none;animation:splash-dissolve .65s ease-in forwards}
+.splash.exiting .splash-machine{animation:splash-launch .5s cubic-bezier(.45,0,.8,.4) forwards}
+.splash.exiting .splash-logo,.splash.exiting .splash-tagline,.splash.exiting .splash-skip{animation:splash-dissolve .18s ease-out forwards}
+.splash-payline{position:absolute;top:calc(50% - 32px);left:6px;right:6px;height:64px;border-block:1px solid color-mix(in srgb,var(--acid),transparent 40%);background:color-mix(in srgb,var(--acid),transparent 96%);pointer-events:none;z-index:3}
+.splash-payline::before,.splash-payline::after{content:'◆';position:absolute;top:22px;color:var(--acid);font-size:12px}.splash-payline::before{left:-5px}.splash-payline::after{right:-5px}
+.splash-skip{margin-top:32px;border:1px solid #4a4d54;border-radius:24px;padding:12px 24px;color:#dfe0e3;background:#24262b;font-size:14px}.splash-skip:hover{border-color:var(--acid);color:var(--acid)}
+@keyframes splash-roll{to{transform:translateY(-50%)}}
+@keyframes splash-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes splash-launch{0%{transform:scale(1.02);opacity:1}25%{transform:scale(1.18);opacity:1}100%{transform:scale(2.6);opacity:0;filter:blur(8px)}}
+@keyframes splash-dissolve{to{opacity:0}}
+@keyframes splash-menu-in{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.rolling .splash-track,.rolling .splash-machine,body.splash-exiting main{animation:none}.splash-track{will-change:auto}}
+@media(max-height:500px){.splash-logo{font-size:40px}.splash-tagline{margin:8px 0 14px}.splash-skip{margin-top:16px}}
