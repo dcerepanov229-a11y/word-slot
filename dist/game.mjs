@@ -28,4 +28,3 @@ export function parseSave(raw, words){
   return {spins,inventory,last:words.some(w=>w.id===data.last)&&inventory[data.last]?data.last:null};
  }catch{return empty}
 }
-
