@@ -10,9 +10,10 @@ async function stateFor(db,id){
 export default {async fetch(request,env){
  const headers={'Content-Type':'application/json','Cache-Control':'no-store','Vary':'Origin'};
  const origin=request.headers.get('Origin');
- if(origin===env.APP_ORIGIN){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Headers']='Content-Type';headers['Access-Control-Allow-Methods']='POST,OPTIONS'}
+ const allowed=origin===env.APP_ORIGIN||origin==='https://word-slot-api.vercel.app';
+ if(allowed){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Headers']='Content-Type';headers['Access-Control-Allow-Methods']='POST,OPTIONS'}
  const reply=(body,status=200)=>new Response(JSON.stringify(body),{status,headers});
- if(origin&&origin!==env.APP_ORIGIN)return reply({error:'origin'},403);
+ if(origin&&!allowed)return reply({error:'origin'},403);
  if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
  if(request.method!=='POST')return reply({error:'method'},405);
  if(Number(request.headers.get('content-length'))>20000)return reply({error:'body'},413);
@@ -25,16 +26,19 @@ export default {async fetch(request,env){
  const path=new URL(request.url).pathname;
  if(path==='/me')return reply({state:await stateFor(env.DB,user.id)});
  if(path==='/leaders'){
- const {results}=await env.DB.prepare("SELECT p.id,p.username,p.name,p.photo_url,COUNT(DISTINCT s.word_id) AS score FROM players p JOIN spins s ON s.user_id=p.id WHERE s.rarity='insane' AND s.word_id IS NOT NULL GROUP BY p.id ORDER BY score DESC,MIN(s.created),p.id LIMIT 50").all();
- return reply({leaders:results});
+ const {results}=await env.DB.prepare("SELECT p.id,p.username,p.name,p.photo_url,s.word_id,s.created FROM (SELECT user_id,word_id,created,ROW_NUMBER() OVER(PARTITION BY word_id ORDER BY created,user_id,request_id) AS position FROM spins WHERE rarity='insane' AND word_id IS NOT NULL) s JOIN players p ON p.id=s.user_id WHERE s.position=1 ORDER BY s.created,p.id,s.word_id").all();
+ return reply({leaders:results.map(row=>({...row,word:words.find(w=>w.id===row.word_id)?.text||row.word_id}))});
  }
  if(path==='/spin'){
  if(typeof body.requestId!=='string'||!/^[a-f0-9-]{36}$/.test(body.requestId))return reply({error:'requestId'},400);
  let event=await env.DB.prepare('SELECT word_id,rarity FROM spins WHERE user_id=? AND request_id=?').bind(user.id,body.requestId).first();
  if(!event){
- const {word,rarity}=draw(words,()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296),now=Date.now();
+ const owned=(await stateFor(env.DB,user.id)).inventory;
+ const {results:claimed}=await env.DB.prepare("SELECT DISTINCT word_id FROM spins WHERE rarity='insane' AND word_id IS NOT NULL").all();
+ for(const row of claimed)owned[row.word_id]=1;
+ const {word,rarity}=draw(words,()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296,owned),now=Date.now();
  // Atomic cooldown also prevents concurrent requests from bypassing the spin interval.
- await env.DB.prepare('INSERT OR IGNORE INTO spins(user_id,request_id,word_id,rarity,created) SELECT ?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM spins WHERE user_id=? AND created>?)').bind(user.id,body.requestId,word?.id||null,rarity,now,user.id,now-1500).run();
+ await env.DB.prepare("INSERT OR IGNORE INTO spins(user_id,request_id,word_id,rarity,created) SELECT ?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM spins WHERE user_id=? AND created>?) AND (?!='insane' OR NOT EXISTS (SELECT 1 FROM spins WHERE rarity='insane' AND word_id=?))").bind(user.id,body.requestId,word?.id||null,rarity,now,user.id,now-1500,rarity,word?.id||null).run();
  event=await env.DB.prepare('SELECT word_id,rarity FROM spins WHERE user_id=? AND request_id=?').bind(user.id,body.requestId).first();
  if(!event)return reply({error:'cooldown'},429);
  }
