@@ -1,0 +1,47 @@
+name: Publish game
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Import initial source archive
+        if: hashFiles('github-project.zip') != ''
+        run: |
+          unzip -o github-project.zip
+          git rm github-project.zip
+          git add README.md UPDATE.md check.mjs .gitignore dist server
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import Word Slot source files"
+          git push
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Check game and server
+        run: |
+          node check.mjs
+          node server/check.mjs
+          node server/integration-check.mjs
+          node --check dist/app.js
+          node --check dist/splash.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
