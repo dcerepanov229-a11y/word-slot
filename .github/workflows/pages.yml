@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 concurrency:
@@ -18,16 +18,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-      - name: Import initial source archive
-        if: hashFiles('github-project.zip') != ''
-        run: |
-          unzip -o github-project.zip
-          git rm github-project.zip
-          git add README.md UPDATE.md check.mjs .gitignore dist server
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Import Word Slot source files"
-          git push
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
