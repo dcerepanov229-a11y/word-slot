@@ -7,6 +7,7 @@ try{tg?.ready();tg?.expand();tg?.setHeaderColor('#101114');tg?.setBackgroundColo
 let words=[],state,spinning=false,limit=60,audioEnabled=false,audioContext;
 const player=tg?.initDataUnsafe?.user;
 let online=!!(API_URL&&tg?.initData);
+let stateKnown=!online;
 const storageKey=player?.id?`slovo-slot-v1-${player.id}`:'slovo-slot-v1';
 function save(){try{localStorage.setItem(online?storageKey+'-server':storageKey,JSON.stringify(state))}catch{$('storage-warning').hidden=false}}
 function tone(frequency,duration=.08,volume=.04,delay=0){if(!audioEnabled)return;try{audioContext??=new AudioContext();audioContext.resume();const osc=audioContext.createOscillator(),gain=audioContext.createGain(),t=audioContext.currentTime+delay;osc.type='sine';osc.connect(gain);gain.connect(audioContext.destination);osc.frequency.setValueAtTime(frequency,t);gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(volume,t+.008);gain.gain.exponentialRampToValueAtTime(.001,t+duration);osc.start(t);osc.stop(t+duration+.01)}catch{}}
@@ -32,6 +33,7 @@ async function serverSpin(){
 }
 
 function render(){
+ if(!stateKnown){for(const id of ['collected','spins','legends','count'])$(id).textContent='—';$('progress').textContent='Ожидаем сервер';$('cards').textContent='Коллекция сохранена на сервере. Ожидаем соединение…';$('more').hidden=true;return}
  const owned=Object.keys(state.inventory).length;
  $('collected').innerHTML=`${owned}<span>/ ${words.length}</span>`;$('spins').textContent=state.spins;$('count').textContent=owned;
  $('legends').innerHTML=`${words.filter(w=>w.rarity==='legendary'&&state.inventory[w.id]).length}<span>/ ${words.filter(w=>w.rarity==='legendary').length}</span>`;
@@ -69,7 +71,7 @@ async function spin(){
   }
   const result=await outcome;if(result.error)throw result.error;
   const {word:w,rarity}=result.value,fresh=w&&!state.inventory[w.id];
-  if(online){state=parseSave(JSON.stringify(result.value.state),words);save()}else{if(w)state.inventory[w.id]=(state.inventory[w.id]||0)+1;state.spins++;state.last=w?.id||null;save()}
+  if(online){state=parseSave(JSON.stringify(result.value.state),words);stateKnown=true;save()}else{if(w)state.inventory[w.id]=(state.inventory[w.id]||0)+1;state.spins++;state.last=w?.id||null;save()}
   if(w)showWord(w,fresh);else{$('word').textContent=rarities[rarity].name;$('word').style.color=rarities[rarity].color;$('result').style.color=rarities[rarity].color;$('result').textContent='Слова скоро появятся · вращение учтено'}
   render();beep(rarity);try{tg?.HapticFeedback?.notificationOccurred('success')}catch{}
  }catch(error){$('word').textContent='Попробуем ещё?';$('result').textContent=error.message}
@@ -82,8 +84,8 @@ async function init(){let splashDone=Promise.resolve();try{
  if(!words.length||new Set(words.map(w=>w.id)).size!==words.length||words.some(w=>!rarities[w.rarity]||typeof w.text!=='string'))throw Error('dictionary');
  splashDone=playSplash(words);
  let raw=null;try{raw=localStorage.getItem(online?storageKey+'-server':storageKey)}catch{$('storage-warning').hidden=false}
- state=parseSave(raw,words);render();
- if(online){try{state=parseSave(JSON.stringify((await api('/me')).state),words);save()}catch{$('result').textContent='Нет связи с сервером. Показана последняя сохранённая коллекция. Повтори вращение или зайди позже.'}}
+ state=parseSave(raw,words);stateKnown=!online||raw!==null;render();
+ if(online){try{state=parseSave(JSON.stringify((await api('/me')).state),words);stateKnown=true;save()}catch{$('result').textContent=stateKnown?'Нет связи с сервером. Показана последняя сохранённая коллекция.':'Прогресс сохранён на сервере. Сейчас нет связи. Попробуй вращение или зайди позже.'}}
  if(state.last)showWord(words.find(w=>w.id===state.last),false);render();$('spin').disabled=false;
  $('odds-list').innerHTML=Object.entries(rarities).map(([key,r])=>`<div class="odds-row" style="--color:${r.color}"><div><b>${r.plural}</b></div><strong>${r.chance}%</strong></div>`).join('');
  }catch(error){$('result').textContent=words.length?'Не удалось подключиться к серверу. Открой игру заново из Telegram или попробуй позже.':'Не удалось загрузить слова. Обнови страницу.'}
