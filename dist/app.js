@@ -1,5 +1,5 @@
 import {rarities,draw,parseSave} from './game.mjs?v=20261202-intro1';
-import {API_URL} from './config.js?v=20261202-network3';
+import {API_URL} from './config.js?v=20261202-network4';
 import {playSplash,dismissSplash} from './splash.js?v=20261202-intro2';
 const $=id=>document.getElementById(id);
 const tg=window.Telegram?.WebApp;
@@ -11,7 +11,26 @@ const storageKey=player?.id?`slovo-slot-v1-${player.id}`:'slovo-slot-v1';
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{$('storage-warning').hidden=false}}
 function tone(frequency,duration=.08,volume=.04,delay=0){if(!audioEnabled)return;try{audioContext??=new AudioContext();audioContext.resume();const osc=audioContext.createOscillator(),gain=audioContext.createGain(),t=audioContext.currentTime+delay;osc.type='sine';osc.connect(gain);gain.connect(audioContext.destination);osc.frequency.setValueAtTime(frequency,t);gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(volume,t+.008);gain.gain.exponentialRampToValueAtTime(.001,t+duration);osc.start(t);osc.stop(t+duration+.01)}catch{}}
 function beep(rarity){const root={common:440,rare:554,epic:659,legendary:880,interesting:740,insane:988}[rarity];[1,1.25,1.5].forEach((ratio,i)=>tone(root*ratio,.24,.035,i*.08))}
-async function api(path,body={}){const response=await fetch(API_URL.replace(/\/$/,'')+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,initData:tg.initData}),signal:AbortSignal.timeout(5000)});if(!response.ok)throw Error(response.status===401?'Открой игру заново из Telegram.':'Сервер недоступен. Попробуй ещё раз.');return response.json()}
+async function api(path,body={}){
+ const payload=JSON.stringify({...body,initData:tg.initData});
+ for(let attempt=0;attempt<2;attempt++){
+  let response;
+  try{response=await fetch(API_URL.replace(/\/$/,'')+path,{method:'POST',headers:{'Content-Type':'application/json'},body:payload,signal:AbortSignal.timeout(20000)})}
+  catch{if(!attempt)continue;throw Error('Сервер долго отвечает. Нажми «Вращать», чтобы проверить результат этого же вращения.')}
+  if(response.status>=500&&!attempt)continue;
+  if(!response.ok)throw Error(response.status===401?'Открой игру заново из Telegram.':response.status===429?'Подожди немного и повтори вращение.':'Сервер недоступен. Попробуй ещё раз.');
+  try{return await response.json()}catch{if(!attempt)continue;throw Error('Не удалось получить ответ сервера. Попробуй ещё раз.')}
+ }
+}
+let pendingSpinId=null;
+try{pendingSpinId=localStorage.getItem(storageKey+'-pending-spin')}catch{}
+function pendingSpin(value){pendingSpinId=value;try{if(value)localStorage.setItem(storageKey+'-pending-spin',value);else localStorage.removeItem(storageKey+'-pending-spin')}catch{}}
+async function serverSpin(){
+ pendingSpin(pendingSpinId||crypto.randomUUID());
+ const result=await api('/spin',{requestId:pendingSpinId});
+ pendingSpin(null);return result;
+}
+
 function render(){
  const owned=Object.keys(state.inventory).length;
  $('collected').innerHTML=`${owned}<span>/ ${words.length}</span>`;$('spins').textContent=state.spins;$('count').textContent=owned;
@@ -39,7 +58,7 @@ async function spin(){
  spinning=true;$('spin').disabled=true;$('spin').textContent='Ловим слово…';document.body.classList.add('spinning');
  tone(220,.15,.035);tone(330,.16,.03,.08);
  try{
-  const pending=online?api('/spin',{requestId:crypto.randomUUID()}):Promise.resolve(draw(words));
+  const pending=online?serverSpin():Promise.resolve(draw(words));
   // Capture rejection immediately while the visual reel is running.
   const outcome=pending.then(value=>({value}),error=>({error}));
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -59,7 +78,7 @@ async function spin(){
 
 $('spin').disabled=true;
 async function init(){let splashDone=Promise.resolve();try{
- const response=await fetch('./words.json',{signal:AbortSignal.timeout(5000)});if(!response.ok)throw Error('words');words=await response.json();
+ const response=await fetch('./words.json',{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('words');words=await response.json();
  if(!words.length||new Set(words.map(w=>w.id)).size!==words.length||words.some(w=>!rarities[w.rarity]||typeof w.text!=='string'))throw Error('dictionary');
  splashDone=playSplash(words);
  let raw=null;try{raw=localStorage.getItem(storageKey)}catch{$('storage-warning').hidden=false}
