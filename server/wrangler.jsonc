@@ -1,7 +1,15 @@
 {
-  "name": "slovo-ranking",
+  "name": "slovo-api",
   "main": "worker.mjs",
   "compatibility_date": "2026-12-01",
-  "vars": { "APP_ORIGIN": "https://YOUR-LOGIN.github.io" },
-  "d1_databases": [{ "binding": "DB", "database_name": "slovo", "database_id": "REPLACE_WITH_D1_DATABASE_ID" }]
+  "vars": {
+    "APP_ORIGIN": "https://dcerepanov229-a11y.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "slovo",
+      "database_id": "98924440-3863-40cb-8f8c-b32e47d9c642"
+    }
+  ]
 }
