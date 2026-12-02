@@ -10,10 +10,9 @@ async function stateFor(db,id){
 export default {async fetch(request,env){
  const headers={'Content-Type':'application/json','Cache-Control':'no-store','Vary':'Origin'};
  const origin=request.headers.get('Origin');
- const allowed=origin===env.APP_ORIGIN||origin==='https://word-slot-api.vercel.app';
- if(allowed){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Headers']='Content-Type';headers['Access-Control-Allow-Methods']='POST,OPTIONS'}
+ if(origin===env.APP_ORIGIN){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Headers']='Content-Type';headers['Access-Control-Allow-Methods']='POST,OPTIONS'}
  const reply=(body,status=200)=>new Response(JSON.stringify(body),{status,headers});
- if(origin&&!allowed)return reply({error:'origin'},403);
+ if(origin&&origin!==env.APP_ORIGIN)return reply({error:'origin'},403);
  if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
  if(request.method!=='POST')return reply({error:'method'},405);
  if(Number(request.headers.get('content-length'))>20000)return reply({error:'body'},413);

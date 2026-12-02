@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync('dist/app.js','utf8'),code=source.slice(source.indexOf('async function api('),source.indexOf('\nfunction render()'));
+let mode='timeout',calls=[],saved=new Map(),sequence=0;
+const globals={API_URL:'https://example.test',tg:{initData:'test'},storageKey:'player-test',AbortSignal,crypto:{randomUUID:()=>`id-${++sequence}`},localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)},fetch:async(url,options)=>{calls.push(JSON.parse(options.body));if(mode==='timeout')throw Error('signal timed out');if(mode==='auth')return {ok:false,status:401};return {ok:true,status:200,json:async()=>({word:{id:'saved'}})}}};
+let ctx=vm.createContext({...globals});vm.runInContext(code,ctx);
+await assert.rejects(vm.runInContext('serverSpin()',ctx),/Сервер долго отвечает/);
+assert.equal(calls.length,2);assert.equal(calls[0].requestId,calls[1].requestId);assert.equal(saved.get('player-test-pending-spin'),'id-1');
+ctx=vm.createContext({...globals});vm.runInContext(code,ctx);mode='ok';await vm.runInContext('serverSpin()',ctx);assert.equal(calls.at(-1).requestId,'id-1');assert.equal(saved.size,0);
+await vm.runInContext('serverSpin()',ctx);assert.equal(calls.at(-1).requestId,'id-2');
+mode='auth';calls=[];await assert.rejects(vm.runInContext("api('/me')",ctx),/Telegram/);assert.equal(calls.length,1);
+console.log('PASS: timeout retry, same spin ID across reload, clear only on success, auth not retried');
