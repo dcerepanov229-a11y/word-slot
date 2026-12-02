@@ -24,5 +24,25 @@ db.prepare('INSERT INTO spins VALUES(?,?,?,?,?)').run(1,'fixture-2','insane-a','
 db.prepare('INSERT INTO spins VALUES(?,?,?,?,?)').run(2,'fixture-3','insane-b','insane',3);
 db.prepare('INSERT INTO spins VALUES(?,?,?,?,?)').run(2,'fixture-4','insane-c','insane',4);
 const leaders=(await (await call('/leaders',{initData})).json()).leaders;
-assert.deepEqual(leaders.map(p=>[p.id,p.score]),[[2,2],[1,1]]);
+assert.deepEqual(leaders.map(p=>[p.id,p.word_id]),[[1,'insane-a'],[2,'insane-b'],[2,'insane-c']]);
+db.prepare('INSERT INTO spins VALUES(?,?,?,?,?)').run(2,'fixture-5','insane-a','insane',5);
+assert.equal((await (await call('/leaders',{initData})).json()).leaders.filter(p=>p.word_id==='insane-a').length,1);
+
+db.exec('DELETE FROM spins');
+const original=crypto.getRandomValues.bind(crypto);
+crypto.getRandomValues=array=>{array[0]=4294967295;return array};
+const drop1=await (await call('/spin',{initData,requestId:crypto.randomUUID()})).json();
+assert.equal(drop1.rarity,'insane');
+let list=(await (await call('/leaders',{initData})).json()).leaders;
+assert.equal(list.length,1);assert.equal(list[0].id,1);assert.equal(list[0].word,drop1.word.text);
+const drop2=await (await call('/spin',{initData:signed(2),requestId:crypto.randomUUID()})).json();
+assert.equal(drop2.rarity,'insane');assert.notEqual(drop2.word.id,drop1.word.id);
+assert.equal((await (await call('/me',{initData})).json()).state.inventory[drop1.word.id],1);
+crypto.getRandomValues=array=>{array[0]=0;return array};
+db.exec('UPDATE spins SET created=0');
+const common1=await (await call('/spin',{initData,requestId:crypto.randomUUID()})).json();
+db.exec('UPDATE spins SET created=0');
+const common2=await (await call('/spin',{initData,requestId:crypto.randomUUID()})).json();
+assert.equal(common2.word.id,common1.word.id);assert.equal(common2.state.inventory[common1.word.id],2);
+crypto.getRandomValues=original;
 console.log('PASS: SQL-backed spin, idempotency, cooldown, auth, CORS, account separation, unique ranking');db.close();
