@@ -1,5 +1,5 @@
 import {rarities,draw,parseSave} from './game.mjs?v=20261202-intro1';
-import {API_URL} from './config.js?v=20261202-network2';
+import {API_URL} from './config.js?v=20261202-network3';
 import {playSplash,dismissSplash} from './splash.js?v=20261202-intro2';
 const $=id=>document.getElementById(id);
 const tg=window.Telegram?.WebApp;
